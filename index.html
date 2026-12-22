@@ -23,7 +23,7 @@
             <div class="stats-container">
                 <article class="stat-card">
                     <h3>Done Today</h3>
-                    <p>3/5</p>
+                    <p id="done-today">0/0</p>
                 </article>
 
                 <article class="stat-card">
@@ -32,8 +32,8 @@
                 </article>
 
                 <article class="stat-card">
-                    <h3>This Week</h3>
-                    <p>69%</p>
+                    <h3>Total Habits</h3>
+                    <p id="total-habits">0</p>
                 </article>
             </div>
         </section>
@@ -42,50 +42,14 @@
 
             <h2>My Habits</h2>
 
-            <div class="habits-container">
-                <article class="habit-card">
-                    <span class="habit-icon">📚</span>
-                    <h3>Read Books</h3>
-                    <p>🔥 7 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-                <article class="habit-card">
-                    <span class="habit-icon">🏃</span>
-                    <h3>Exercise</h3>
-                    <p>🔥 12 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-                <article class="habit-card">
-                    <span class="habit-icon">💧</span>
-                    <h3>Drink Water</h3>
-                    <p>🔥 5 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-                <article class="habit-card">
-                    <span class="habit-icon">💻</span>
-                    <h3>Learn Coding</h3>
-                    <p>🔥 9 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-                <article class="habit-card">
-                    <span class="habit-icon">🧘</span>
-                    <h3>Meditation</h3>
-                    <p>🔥 4 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-                <article class="habit-card">
-                    <span class="habit-icon">⌨️</span>
-                    <h3>Typing</h3>
-                    <p>🔥 7 Days Streak</p>
-                    <button type="button">Complete</button>
-                </article>
-            </div>
+            <div class="habits-container" id="habits-container"></div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>Built with the CodGen Frontend Internship | codgen.in</p>
+        <p>Built with the CodGen Frontend Internship | <a href="https://codgen.in">codgen.in</a></p>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
