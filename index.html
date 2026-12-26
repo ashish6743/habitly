@@ -39,10 +39,47 @@
         </section>
 
         <section class="habits-section">
-
             <h2>My Habits</h2>
 
+            <div class="add-habit">
+                <input type="text" id="habit-input" placeholder="Enter a new habit...">
+                <p id="habit-error" class="form-error"></p>
+
+                <div class="emoji-picker" id="emoji-picker">
+                    <button type="button" class="emoji-option selected" data-emoji="📚">📚</button>
+                    <button type="button" class="emoji-option" data-emoji="🏃">🏃</button>
+                    <button type="button" class="emoji-option" data-emoji="💧">💧</button>
+                    <button type="button" class="emoji-option" data-emoji="💻">💻</button>
+                    <button type="button" class="emoji-option" data-emoji="🧘">🧘</button>
+                    <button type="button" class="emoji-option" data-emoji="🎯">🎯</button>
+                    <button type="button" class="emoji-option" data-emoji="⌨️">⌨️</button>
+                    <button type="button" class="emoji-option" data-emoji="🛀🏽">🛀🏽</button>
+                    <button type="button" class="emoji-option" data-emoji="✍🏽">✍🏽</button>
+                    <button type="button" class="emoji-option" data-emoji="💃🏽">💃🏽</button>
+                    <button type="button" class="emoji-option" data-emoji="⛹🏽">⛹🏽</button>
+                    <button type="button" class="emoji-option" data-emoji="🧑🏽‍🍳">🧑🏽‍🍳</button>
+                    <button type="button" class="emoji-option" data-emoji="💪">💪</button>
+                    <button type="button" class="emoji-option" data-emoji="🏫">🏫</button>
+                    <button type="button" class="emoji-option" data-emoji="🧑🏻‍💼">🧑🏻‍💼</button>
+                    <button type="button" class="emoji-option" data-emoji="🎮">🎮</button>
+                    <button type="button" class="emoji-option" data-emoji="📺">📺</button>
+                    <button type="button" class="emoji-option" data-emoji="🚴🏻">🚴🏻</button>
+                </div>
+
+                <input type="text" id="custom-emoji" placeholder="Enter your own emoji 😊" maxlength="2">
+
+                <button type="button" id="add-habit-btn">+ Add Habit</button>
+            </div>
+
             <div class="habits-container" id="habits-container"></div>
+        </section>
+        <section class="quote-section">
+            <h2>Daily Motivation ✨</h2>
+
+            <div class="quote-card">
+                <p id="quote-text">Loading...</p>
+                <span id="quote-author"></span>
+            </div>
         </section>
     </main>
 

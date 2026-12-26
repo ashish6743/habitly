@@ -108,12 +108,82 @@ main {
 
 .habits-section {
     margin-bottom: var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .habits-container {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--spacing-lg);
+    
+}
+
+.add-habit {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+    border: 2px solid var(--text);
+    padding: 25px;
+    border-radius: var(--radius);
+}
+
+.add-habit input {
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.add-habit .form-error {
+    color: #DC2626;
+    font-size: 13px;
+    margin-top: 6px;
+    min-height: 18px;
+}
+
+.add-habit> button {
+    background-color: var(--secondary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-habit button:hover {
+    background-color: #0D9488;
+}
+
+.complete-btn.completed {
+    background-color: #0B1F3A;
+}
+
+.emoji-picker {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.emoji-option {
+    padding: 8px;
+    font-size: 22px;
+    background: white;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.emoji-option.selected {
+    border: 2px solid var(--secondary);
+    background: #CCFBF1;
 }
 
 .habit-card {
@@ -143,7 +213,7 @@ main {
     font-weight: 600;
 }
 
-.habit-card button {
+.habit-card .complete-btn {
     background-color: var(--secondary);
     color: var(--white);
     border: none;
@@ -155,14 +225,77 @@ main {
     transition: background-color 0.3s ease;
 }
 
+.habit-card .complete-btn:hover {
+    background-color: #0D9488;
+}
+
+.habit-card .delete-btn {
+    background-color: #EF4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #DC2626;
+}
+
 .habit-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 25px rgba(11, 31, 58, 0.12);
 }
 
-.habit-card button:hover {
-    background-color: #0D9488;
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
 }
+
+.empty-state h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.quote-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.quote-section h2 {
+    color: var(--primary);
+    font-size: 24px;
+    margin-bottom: var(--spacing-lg);
+}
+
+.quote-card {
+    background-color: var(--white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--secondary);
+}
+
+.quote-card p {
+    color: var(--text);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: var(--spacing-md);
+}
+
+.quote-card span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
 
 .footer {
     background-color: var(--primary);
@@ -173,12 +306,12 @@ main {
 }
 
 .footer a {
-  color: var(--secondary);
-  text-decoration: none;
+    color: var(--secondary);
+    text-decoration: none;
 }
 
 .footer a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
 }
 
 
